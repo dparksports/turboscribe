@@ -107,10 +107,6 @@ dotnet publish -c Release LongAudioApp/LongAudioApp.csproj -o publish
 
 Python dependencies are auto-installed on first run via the built-in `PipInstaller`.
 
-## License
-
-Apache License 2.0 — see [LICENSE](LICENSE) for details.
-
 ## Credits
 
 - **Whisper**: OpenAI's speech recognition model
@@ -120,4 +116,6 @@ Apache License 2.0 — see [LICENSE](LICENSE) for details.
 
 ---
 
-Made with ❤️ in California
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
