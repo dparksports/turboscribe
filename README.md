@@ -8,9 +8,9 @@ TurboScribe uses OpenAI's Whisper models to transcribe long-form audio files (ho
 
 ## Download
 
-**[📥 Download TurboScribe-v2.0.0.zip](https://github.com/dparksports/turboscribe/releases/download/v2.0.0/TurboScribe-v2.0.0.zip)** — the newest release that still ships a file. Extract the zip and run `TurboScribe.exe` — no installation required.
+**[📥 Download TurboScribe-v2.0.0.zip](https://github.com/dparksports/turboscribe/releases/download/v2026.02.09.1/TurboScribe-v2.0.0.zip)** — the newest release that still ships a file. Extract the zip and run `TurboScribe.exe` — no installation required.
 
-The tags from v2.0.1 through v3.3.3 exist but currently have **no downloadable files**. To run the code as it stands in this repository, build from source (below).
+The tags from v2026.02.09.2 through v2026.02.10.6 exist but currently have **no downloadable files**. To run the code as it stands in this repository, build from source (below).
 
 ## Features
 
